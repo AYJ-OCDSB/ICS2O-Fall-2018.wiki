@@ -1,4 +1,4 @@
-+# SDLC
+# SDLC
 
 <a href="http://upload.wikimedia.org/wikipedia/commons/1/19/SDLC_-_Software_Development_Life_Cycle.jpg"><img src="./images/SDLC.jpg" width="400" alt="Software Development Life Cycle"></a>
 
