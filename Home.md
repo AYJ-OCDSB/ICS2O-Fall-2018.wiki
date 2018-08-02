@@ -1,4 +1,4 @@
-+# Welcome to the ICS2O Course Page!
+# Welcome to the ICS2O Course Page!
 
 The information below is for guidance only.  Please see your teacher for more information.
 
