@@ -23,6 +23,9 @@ This course introduces students to computer programming. Students will plan and 
 
 #### Sample Tasks
 Students will complete the following sample tasks during the team, in which an equal distribution and weighting will be placed upon the student's demonstration of knowledge, their ability communicate, think, and apply the knowledge:
+* Completion of modules assigned on khanacademy.org
+* Completion of assigned online modules (freecodecamp.org)
+* Learning log
 * Written Reports
 * Presentations
 * Interviews
@@ -33,9 +36,10 @@ Students will complete the following sample tasks during the team, in which an e
 * Problem solving
 * Computer program debugging
 * Computer program development
+* Multimedia presentation
 
 #### Final evaluation
-Based on the work completed during the term, students will complete culminating tasks that allow the students to demonstrate their understanding.
+Based on the work completed during the term, students will complete culminating tasks that allow the students to demonstrate their understanding:
 
 ## Equipment / Materials
 
@@ -62,7 +66,7 @@ Deadlines are realistic in the normal working life outside of the school setting
 * It is **your** responsibility to seek assistance from the teacher when you feel unable to complete a task / assignment due to insufficient knowledge or skill. Ensure that you have also sought the assistance of your peers if you have difficulties get answers immediately from your teacher. It is not acceptable to advise the teacher of difficulty the day before / on the day a task / assignment is due.
 * It is never acceptable to submit work late without negotiating alternate deadlines.
 * Some deadlines are negotiable, some are absolute. If you do not submit / complete work on either a negotiated or absolute deadline that work may not be assessed / evaluated. In those cases you may receive a mark of zero for that particular task.
-* Chronic lateness in submitting tasks / assignments may prevent your teacher from evaluating your work and may require you to demonstrate your knowledge and skills within an alternate setting such as summer school
+* Chronic lateness in submitting tasks / assignments may prevent your teacher from evaluating your work and may require you to demonstrate your knowledge and skills within an alternate setting such as summer school.
 
 ## Plagiarism and Discipline
 It is **expected** that students will produce **their own original work**. It is also expected that students will require the use of examples to gather a full understanding of the work they are completing. Students **must cite all sources** (including imagery) that they are using to gather their information to complete their work.  
