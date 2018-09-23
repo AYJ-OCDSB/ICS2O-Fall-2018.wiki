@@ -21,6 +21,30 @@ This course introduces students to computer programming. Students will plan and 
 * Students will be provided with numerous/varied opportunities to demonstrate their achievement.
 * Skills such as the ability to work independently, demonstrate teamwork, efficient work/study skills, and initiative will be assessed and reported separately from the subject grade.
 
+#### Term Work: 70%
+#### Final Summative Evaluations: 30%
+Final Programming Project & Final Presentation
+
+
+#### Evaluation:
+_Assessment_, _Evaluation_, and _Reporting _
+
+The following learning skills and works habits will be developed, assessed, and reported during this course: 
+
+Responsibility: fulfills responsibilities and commitments 
+Organization: manages time to complete tasks and achieve goals 
+Independent work: uses class time appropriately to complete tasks 
+Collaboration: works with others and promotes critical thinking 
+Initiative: demonstrates curiosity and an interest in learning 
+Self-Regulation: sets goals and monitors progress towards achievement
+
+
+#### Levels of Achievement
+Level 1: 50 - 69%  
+Level 2: 70 – 79%  
+Level 3: 80 – 89%  
+Level 4: 90 - 100%
+
 #### Sample Tasks
 Students will complete the following sample tasks during the team, in which an equal distribution and weighting will be placed upon the student's demonstration of knowledge, their ability communicate, think, and apply the knowledge:
 * Completion of modules assigned on khanacademy.org
