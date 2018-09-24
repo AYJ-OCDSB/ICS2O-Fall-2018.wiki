@@ -27,7 +27,7 @@ Final Programming Project & Final Presentation
 
 
 #### Evaluation:
-_Assessment_, _Evaluation_, and _Reporting _
+_Assessment_, _Evaluation_, and _Reporting_
 
 The following learning skills and works habits will be developed, assessed, and reported during this course: 
 
