@@ -31,12 +31,12 @@ _Assessment_, _Evaluation_, and _Reporting_
 
 The following learning skills and works habits will be developed, assessed, and reported during this course: 
 
-Responsibility: fulfills responsibilities and commitments 
-Organization: manages time to complete tasks and achieve goals 
-Independent work: uses class time appropriately to complete tasks 
-Collaboration: works with others and promotes critical thinking 
-Initiative: demonstrates curiosity and an interest in learning 
-Self-Regulation: sets goals and monitors progress towards achievement
+_Responsibility_: fulfills responsibilities and commitments  
+_Organization_: manages time to complete tasks and achieve goals  
+_Independent work_: uses class time appropriately to complete tasks   
+_Collaboration_: works with others and promotes critical thinking  
+_Initiative_: demonstrates curiosity and an interest in learning  
+_Self-Regulation_: sets goals and monitors progress towards achievement
 
 
 #### Levels of Achievement
@@ -67,7 +67,7 @@ Based on the work completed during the term, students will complete culminating 
 
 ## Equipment / Materials
 
-A personal organization system, either physical **or** electronic, would prove useful in this course, to ensure that you are meeting all deadlines.  All course materials will be provided through an online medium; however, if you would like to take notes on anything in class, you are free to do so as necesary.
+A personal organization system, either physical **or** electronic, would prove useful in this course, to ensure that you are meeting all deadlines.  All course materials will be provided through an online medium; however, if you would like to take notes on anything in class, you are free to do so as necessary.
 
 Occasionally additional material(s) will be needed for projects and assignments.
 
